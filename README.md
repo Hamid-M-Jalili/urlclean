@@ -30,6 +30,14 @@ Non-URL input passes through unchanged. Fragments and non-tracking params are pr
 
 `utm_*` (any case), `fbclid`, `gclid`, `si`, `mc_*`, `_branch_*`
 
+## Demo
+
+```powershell
+.\demo.ps1
+```
+
+Runs 11 before/after examples: default strip list, case-insensitivity, `--keep`, `--rule`, stdin mode, non-URL passthrough, unicode, and clipboard.
+
 ## Development
 
 ```powershell
