@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "urlclean"
+version = "0.1.0"
+description = "Strip tracking parameters from URLs and copy the clean link back."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = [
+    "click>=8.1",
+    "pyperclip>=1.8",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[project.scripts]
+urlclean = "urlclean.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["urlclean"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
